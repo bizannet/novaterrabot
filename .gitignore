@@ -1,0 +1,20 @@
+# Секреты
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+
+# Статистика (не нужна в репозитории)
+stats.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
